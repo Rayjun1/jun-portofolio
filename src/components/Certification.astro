@@ -1,0 +1,110 @@
+---
+import { siteConfig } from "../config";
+---
+
+<section
+  id="certifications"
+  class="p-8 sm:p-12 md:p-16 lg:p-24 scroll-mt-32 bg-gray-50"
+>
+  <!-- ================= TITLE ================= -->
+  <div class="mb-10">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold text-gray-900">
+      Certifications
+    </h2>
+    <div
+      class="w-[75px] h-[5px] mt-2 rounded-full"
+      style={{ backgroundColor: siteConfig.accentColor }}
+    />
+  </div>
+
+  <!-- ================= HORIZONTAL SCROLL ================= -->
+  <div class="flex gap-6 overflow-x-auto pb-4 scroll-smooth">
+
+    <!-- CARD TEMPLATE -->
+    {[
+      { src: "/images/certifications/Intro to Deep Learning.png", title: "Intro to Deep Learning – Kaggle" },
+      { src: "/images/certifications/Intro to Machine Learning.png", title: "Intro to Machine Learning – Kaggle" },
+      { src: "/images/certifications/Python.png", title: "Python – Kaggle" },
+      { src: "/images/certifications/RH124-9.0.png", title: "Red Hat System Administration I (RH124)" },
+      { src: "/images/certifications/RH134-9.3.png", title: "Red Hat System Administration II (RH134)" },
+      { src: "/images/certifications/Sertif Revou.png", title: "Data Analytics Mini Course – RevoU" },
+      { src: "/images/certifications/Sertif Speaking Partner.png", title: "English Speaking Course – Speaking Partner" },
+      { src: "/images/certifications/Sertif Speaking Partner 2.png", title: "English Speaking Course - Speaking Partner" },
+    ].map((cert) => (
+      <button
+        type="button"
+        class="min-w-[300px] bg-white border rounded-lg p-4 hover:shadow-md transition text-left"
+        onclick={`openCert('${cert.src}', '${cert.title}')`}
+      >
+        <img
+          src={cert.src}
+          alt={cert.title}
+          class="w-full h-40 object-contain mb-3"
+          loading="lazy"
+        />
+        <p class="text-sm text-center font-medium">
+          {cert.title}
+        </p>
+      </button>
+    ))}
+  </div>
+</section>
+
+<!-- ================= MODAL ================= -->
+<div
+  id="cert-modal"
+  class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4"
+>
+  <div class="relative max-w-5xl w-full">
+    <button
+      class="absolute -top-10 right-0 text-white text-3xl font-bold"
+      onclick="closeCert()"
+      aria-label="Close"
+    >
+      ✕
+    </button>
+
+    <img
+      id="cert-modal-img"
+      src=""
+      alt=""
+      class="w-full max-h-[85vh] object-contain rounded-lg bg-white p-4"
+    />
+  </div>
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script is:inline>
+  const modal = document.getElementById("cert-modal");
+  const modalImg = document.getElementById("cert-modal-img");
+
+  if (!modal || !modalImg) {
+    console.error("Modal element not found");
+  }
+
+  window.openCert = (src, title) => {
+    modalImg.src = src;
+    modalImg.alt = title;
+    modal.classList.remove("hidden");
+    modal.classList.add("flex");
+    document.body.style.overflow = "hidden";
+  };
+
+  window.closeCert = () => {
+    modal.classList.add("hidden");
+    modal.classList.remove("flex");
+    modalImg.src = "";
+    document.body.style.overflow = "";
+  };
+
+  // Close on background click
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) window.closeCert();
+  });
+
+  // Close on ESC
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") window.closeCert();
+  });
+</script>
+

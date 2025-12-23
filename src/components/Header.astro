@@ -12,6 +12,8 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
 >
   <nav class="max-w-7xl mx-auto px-8 py-4">
     <ul class="flex items-center gap-8 justify-center">
+      
+      <!-- About -->
       <li>
         <a
           href="#about"
@@ -20,6 +22,8 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           About
         </a>
       </li>
+
+      <!-- Projects -->
       {
         hasProjects && (
           <li>
@@ -32,6 +36,8 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           </li>
         )
       }
+
+      <!-- Experience -->
       {
         hasExperience && (
           <li>
@@ -44,6 +50,8 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           </li>
         )
       }
+
+      <!-- Education -->
       {
         hasEducation && (
           <li>
@@ -56,6 +64,17 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           </li>
         )
       }
+
+      <!-- Certification -->
+      <li>
+        <a
+          href="#certifications"
+          class="text-gray-700 hover:text-black transition-colors font-medium"
+        >
+          Certification
+        </a>
+      </li>
+
     </ul>
   </nav>
 </header>

@@ -1,92 +1,96 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Rayhan Juniardi",
+  title: "Informatics Student | Data Science & AI Enthusiast",
+  description: "Informatics student at Universitas Al-Azhar Indonesia with a strong interest in Data Science, Artificial Intelligence, and software development. Experienced in academic projects, data analysis, and mobile application development.",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    email: "juniardirayhan@gmail.com",
+    github: "https://github.com/RayJun1",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "Highly motivated Informatics student specializing in Data Science and Artificial Intelligence. Strong analytical background with hands-on experience in data analysis, machine learning, and Android application development. Passionate about applying technology and data-driven solutions to solve real-world problems.",
+  skills: ["Python",
+  "Machine Learning",
+  "Data Analysis",
+  "R",
+  "MySQL",
+  "Android Development",
+  "Kotlin",
+  "TensorFlow & Keras",
+  "Git & GitHub",
+  "Android Studio",
+  "Google Colab",],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "Weather Forecast Android ApplicationAI Dev Roundup Newsletter",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Native Android application that displays real-time weather information using external RESTful APIs. Implemented responsive UI with XML layouts and robust error handling to ensure app stability.",
+      link: "https://github.com/Rayjun1/Aplikasi-Cuaca-Android-Kotlin",
+      skills: ["Kotlin", "Android Studio", "REST API", "XML"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "Inflation and Economic Growth Analysis (2011-2023)",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Quantitative data analysis using Simple Linear Regression and Pearson Correlation to study the impact of inflation on Indonesia's economic growth. Statistical analysis conducted using R.",
+      link: "https://github.com/Rayjun1/Analisis-Inflasi-Ekonomi-Indonesia..git",
+      skills: ["R", "Statistics", "Data Analysis"],
     },
     {
-      name: "ExtensionKit",
+      name: "Image Classification using ResNet-50 CNN",
       description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Deep learning project implementing ResNet-50 architecture to classify image datasets with over 96% accuracy. Applied data augmentation techniques to improve model generalization.",
+      link: "https://github.com/Rayjun1/ResNet50-Image-Classification",
+      skills: ["Python", "TensorFlow", "Keras", "CNN"],
     },
   ],
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "PT. Sarana Infotek Pratama",
+      title: "MEP Estimator",
+      dateRange: "2021 - 2022",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+        "Calculated project work volumes for hospital renovation and piping repair projects, including control panels, piping systems, and HEPA filtration.",
       ],
     },
     {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
+      company: "PT. Sarana Infotek Pratama",
+      title: "MEP Estimator",
+      dateRange: "2021 - 2021",
       bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
-      ],
-    },
-    {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
-      bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "Calculating the volume of pipe leak repair work, work includes Ceiling Demolition and Piping, New Piping Work. ",
       ],
     },
   ],
+
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      school: "Universitas Al-Azhar Indonesia",
+      degree: "Informatics Student",
+      dateRange: "2023 - 2027",
       achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
+        "GPA 3.42 | Focus on Data Science and Artificial Intelligence",
       ],
-    },
-    {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
-      achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
-      ],
+    
+  certifications: [
+  {
+    title: "Intro to Deep Learning – Kaggle",
+    image: "/images/certifications/Intro to Deep Learning.png",
+  },
+  {
+    title: "Intro to Machine Learning – Kaggle",
+    image: "/images/certifications/Intro to Machine Learning.png",
+  },
+  {
+    title: "Python – Kaggle",
+    image: "/images/certifications/Python.png",
+  },
+  {
+    title: "Red Hat System Administration I (RH124)",
+    image: "/images/certifications/RH124-9.0.png",
+  },
+],
+    
+      
     },
   ],
 };
